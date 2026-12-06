@@ -294,7 +294,7 @@
 <stream>streams/journals/corr</stream>
 </article>
 </r>
-<r><article key="journals/ijcv/GraumanWTKMAABBBBCCCCCD25" mdate="2026-11-07">
+<r><article key="journals/ijcv/GraumanWTKMAABBBBCCCCCD25" mdate="2026-12-01">
 <author orcid="0000-0002-9591-5873" pid="57/4553">Kristen Grauman</author>
 <author pid="302/0668">Andrew Westbury</author>
 <author pid="75/2854">Lorenzo Torresani</author>
@@ -376,7 +376,7 @@
 <author pid="386/6728">Shengxin Cindy Zha</author>
 <author pid="81/3-2">Chen Zhao 0002</author>
 <author pid="241/6308-3">Ziwei Zhao 0003</author>
-<author pid="72/888-1">Zhifan Zhu 0001</author>
+<author orcid="0000-0002-0508-128X" pid="72/888-1">Zhifan Zhu 0001</author>
 <author pid="386/7058">Jeff Zhuo</author>
 <author orcid="0000-0001-5244-2407" pid="41/639">Pablo Arbel&#225;ez</author>
 <author orcid="0000-0003-1800-4790" pid="155/9783">Gedas Bertasius</author>
