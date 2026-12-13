@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<dblpperson name="Yale Song" pid="31/9606" n="118">
+<dblpperson name="Yale Song" pid="31/9606" n="119">
 <person key="homepages/31/9606" mdate="2011-05-22">
 <author pid="31/9606">Yale Song</author>
 </person>
@@ -19,6 +19,24 @@
 <ee type="oa">https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GUIDE_A_Benchmark_for_Understanding_and_Assisting_Users_in_Open-Ended_CVPR_2026_paper.html</ee>
 <url>db/conf/cvpr/cvpr2026.html#YangYPLCSK26</url>
 <stream>streams/conf/cvpr</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/emnlp/MondalSPGBPS26" mdate="2026-12-09">
+<author pid="255/8493">Ishani Mondal</author>
+<author pid="170/4082">Yiwen Song</author>
+<author pid="253/6105">Mihir Parmar</author>
+<author pid="183/3699">Palash Goyal</author>
+<author pid="57/5950">Jordan L. Boyd-Graber</author>
+<author pid="14/8360">Tomas Pfister</author>
+<author pid="31/9606">Yale Song</author>
+<title>CANVAS: Continuity-Aware Narrative Generation via Visual Agentic Storyboarding.</title>
+<booktitle>EMNLP (Findings)</booktitle>
+<year>2026</year>
+<pages>1874-1915</pages>
+<crossref>conf/emnlp/2026f</crossref>
+<ee type="oa">https://aclanthology.org/2026.findings-emnlp.92/</ee>
+<url>db/conf/emnlp/emnlp2026f.html#MondalSPGBPS26</url>
+<stream>streams/conf/emnlp</stream>
 </inproceedings>
 </r>
 <r><inproceedings key="conf/wacv/ZhangSDITBK26" mdate="2026-11-07">
